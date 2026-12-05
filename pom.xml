@@ -70,7 +70,6 @@
         <groupId>com.codeborne</groupId>
         <artifactId>selenide</artifactId>
         <version>7.6.0</version>
-        <scope>test</scope>
     </dependency>
     <dependency>
         <groupId>io.qameta.allure</groupId>

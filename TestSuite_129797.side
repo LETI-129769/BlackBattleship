@@ -1,0 +1,1172 @@
+{
+  "id": "94158014-b4ca-428c-9010-41de03906c2c",
+  "version": "2.0",
+  "name": "TestSuite_129797",
+  "url": "https://papergames.io/en/battleship",
+  "tests": [{
+    "id": "0961b355-9fd7-4ec9-a3cc-93e6e3aa1287",
+    "name": "UserStory9 (US 10 ReadMe)",
+    "commands": [{
+      "id": "9c3d07ac-1208-4822-b6d6-7cb8ed816d7a",
+      "comment": "",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5c9fe8b6-4f27-4078-b3de-6ff18a37465a",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1181x688",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "792596b6-3245-4596-b850-abd39fb11472",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "dcb55527-4a71-4167-b0e3-f347753b95fb",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "caf30160-3bf7-4447-9566-2993766ece45",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "79918a19-df3d-407b-a4fc-d5d9c6d89d2e",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "20bb9cc1-0aca-4a8a-93bd-9e85e9a797aa",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d26ffb5b-6e82-44b6-935b-e70c04d5c7a4",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "3a1227a7-e32e-4b93-a2bc-a1a58fd550d7",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6c200ac1-6105-4f9a-8306-b1455a2fbc8c",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "027c454e-75d7-45d0-8155-d30897711fb3",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "46229a8d-53b9-4983-81c3-caaaea0fffb5",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "30d497f5-d684-47c6-ae0e-ee7542575930",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "c7f05c14-2763-4505-87d5-51a9e31d49a9",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "4fc1df41-2604-451f-9033-5cb6e658e7e2",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "bee6b58b-15f8-4774-a25f-03f6248aacf7",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "b2b6bb7d-cc2d-4564-a70e-4087e23cc98c",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "4c2054f9-063d-4294-9cf4-e68419f6012f",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "5b4eb8aa-3eaa-437f-b88c-b657435ce9a7",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "f58a2601-16c1-4355-809c-163bba02e088",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "4600b963-1af6-471d-823d-03dd013f75c4",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cell-3-5 .circle",
+      "targets": [
+        ["css=.cell-3-5 .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "2eb6dfb1-f211-44e3-9833-b6a41423a131",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cell-3-5 .circle",
+      "targets": [
+        ["css=.cell-3-5 .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "7438ca97-ed43-4bd9-8408-6e3a5537d914",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cell-3-5 > .no-hit",
+      "targets": [
+        ["css=.cell-3-5 > .no-hit", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "db67a746-3580-49dd-8882-b5028cada7d0",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "8791cabb-b6f4-4af5-9c0c-3c5da4913140",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "f0cac8d5-eead-409f-8c75-cfd41492ea2e",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "0bad8221-626b-4cc4-9280-2962535d5f3f",
+      "comment": "",
+      "command": "click",
+      "target": "css=.fa-question",
+      "targets": [
+        ["css=.fa-question", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "54996c23-04d6-4cde-8a6e-d73b76cd7718",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "d3c10659-175b-42b1-8ed5-ebaa1b337108",
+      "comment": "Receber feedback visual quando falho o tiro e quando acerto o tiro num navio.",
+      "command": "",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "7259948d-3aa3-4678-8c5d-a9a59bfae384",
+    "name": "UserStory10 (US 11 ReadMe)",
+    "commands": [{
+      "id": "2cd77536-71a2-47a8-ae95-bdd68f086802",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "721e119c-9272-477b-81d5-280e7a6a1c7f",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "7db75106-7572-4edf-8b62-17fdead4ab7d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "b032b0d0-45d7-4ba5-a933-38b20140d07c",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "bb224bce-7da8-4383-9242-42f2d186a71f",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "ab1faa5d-0b95-495c-a004-2389cea52fd9",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "016c2ec1-82dd-419a-be8a-9d98aaafa80f",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "e1e49f7e-5d47-4a90-b830-7e91043a93f0",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a9607e3e-01b0-468a-97f0-9f8682e02ff8",
+      "comment": "Voltar a disparar quando atinjo um navio adversário, para aproveitar a vantagem de um ataque bem-sucedido",
+      "command": "",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "c89066a1-1642-49f0-8c24-f62c5054e453",
+    "name": "UserStory11 (US 12 ReadMe)",
+    "commands": [{
+      "id": "84f72119-29b1-4669-89b2-2f7205c118d6",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(1) .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.w-100:nth-child(1) .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span[2]/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4c26d743-b208-471d-914d-4402722e0822",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(1) .mat-mdc-button-touch-target",
+      "targets": [
+        ["css=.w-100:nth-child(1) .mat-mdc-button-touch-target", "css:finder"],
+        ["xpath=//span[2]/button/span[3]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "73c051d4-c59a-4cb0-b744-e921b13fd636",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "74a74fea-88f9-47e4-8e56-16cb3a2ef368",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn > .front",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn > .front", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8e619a09-d676-4b7e-98e9-9e23d584426c",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b844fca1-15b9-4a74-8080-f517b866adf4",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "229ae02a-41cf-4b92-8fe7-475cf870cb7d",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "72fe6e4d-fd5b-4057-9e34-88459fd88d1d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "82b9b513-490f-43d6-a1ae-7e9fcf50ebe4",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "085973fa-6972-4dac-8d6a-70f54cc48a47",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "c5a2dc2b-985f-42ab-a126-997586dc1702",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "07c9b34b-15eb-4389-a380-77d9363c7470",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "7f418d3f-8ca0-4fc2-9f63-40eb1d017510",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "7700525f-a478-4e32-9c66-ccfddf881934",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "08993605-6930-4aa4-ae79-554adf320983",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "dfe5a304-b0e3-4c4c-a8e3-bb85558c3f30",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "fb372436-8173-4d5f-88b8-32cac61cb42b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.fa-question",
+      "targets": [
+        ["css=.fa-question", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "747518e8-f2a5-4b7e-8463-0fddd9cb2ea7",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "1f7d903b-e5ba-45d0-a724-9cca85e5f66e",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "d80215d8-ad46-4600-8f39-362364661dee",
+      "comment": "Quero encontrar presentes durante a partida e recolhê-los através de disparos, para obter armas adicionais",
+      "command": "",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "8450ac42-f14e-41d0-9981-455917e662c3",
+    "name": "UserStory12 (US 13 ReadMe)",
+    "commands": [{
+      "id": "e0eeb194-555d-4bb4-b96c-281f30ded36c",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(1) .front",
+      "targets": [
+        ["css=.w-100:nth-child(1) .front", "css:finder"],
+        ["xpath=//app-juicy-button/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "2b039592-676f-44e8-a675-967f9a25c329",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(1) .front",
+      "targets": [
+        ["css=.w-100:nth-child(1) .front", "css:finder"],
+        ["xpath=//app-juicy-button/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "38c1c4b1-9bed-46be-8280-0b555249b4f1",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "946edd64-3b51-4067-965d-c1e7fd6d95bc",
+      "comment": "",
+      "command": "click",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "1bb524c3-7b5f-44c3-8a1b-f56da549f904",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d5781870-2583-4ca1-9743-3ccb65abc4aa",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "96ffa870-5198-4dee-8e0a-c8332ed6f956",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "f68d09ce-8441-4224-a24e-0f5be474e34d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "c17413a8-ac2b-4ca4-8c8e-7412694e38cf",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "5168290b-2bc2-49a3-aa7c-7d0010ecc409",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.weapon-button:nth-child(3)",
+      "targets": [
+        ["css=.weapon-button:nth-child(3)", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[3]", "xpath:idRelative"],
+        ["xpath=//button[3]", "xpath:position"],
+        ["xpath=//button[contains(.,'2')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "7da769d5-1fa4-43ab-999e-4b407cc03023",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cell-5-5 .circle",
+      "targets": [
+        ["css=.cell-5-5 .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "0e814f62-a117-4c47-997d-d555083f45a5",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "6669b9db-e12e-4ce1-85b3-c0789a9fad0d",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "2111f106-370d-40b4-a64c-59e40b444270",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "00cc95af-a739-45ce-8465-6d5217ef81d0",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "4ca74347-e56f-45ea-b264-81baeeb490ae",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "c9abf4da-1df9-42c9-9234-da1ed4bd4505",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "f52fb58d-b107-471f-af7d-7770c6d160f5",
+      "comment": "",
+      "command": "click",
+      "target": "css=.fa-question > path",
+      "targets": [
+        ["css=.fa-question > path", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "7a0b5681-cddd-4294-a8b3-ccb193c41628",
+      "comment": "",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=//img[@alt='missile']", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "9401cbea-0860-47fe-bf86-c7435009cdab",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cell-5-2 > .hover",
+      "targets": [
+        ["css=.cell-5-2 > .hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "bbd37c64-2196-4742-87c3-6f9897a3068b",
+      "comment": "",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(2) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(2) > img", "css:finder"],
+        ["xpath=(//img[@alt='fragment-bomb'])[2]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[2]/img", "xpath:idRelative"],
+        ["xpath=//button[2]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "53bcc20b-d67b-489b-9722-57d3d33bece5",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[2]", "xpath:idRelative"],
+        ["xpath=//button[2]", "xpath:position"],
+        ["xpath=//button[contains(.,'1')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "fdaf064a-bc21-4fb0-89ca-fc5eb6cca4b3",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "c3370f9e-886d-474d-8e95-b8c8155692ae",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "1cb936ed-30ff-4e26-af62-b611f9d55009",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "ef0e3980-0eb4-4ea7-92e8-750c785c331c",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "223754dc-4d62-4a14-95ae-bbd19bd85439",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "c1fd4d35-a1e8-4609-866b-b4dc6fb0a7e8",
+      "comment": "",
+      "command": "click",
+      "target": "css=.fa-question > path",
+      "targets": [
+        ["css=.fa-question > path", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "b7250451-e145-4dba-8da6-048189c4bb61",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.weapon-button:nth-child(3)",
+      "targets": [
+        ["css=.weapon-button:nth-child(3)", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[3]", "xpath:idRelative"],
+        ["xpath=//button[3]", "xpath:position"],
+        ["xpath=//button[contains(.,'2')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "166377e0-5749-4a66-80eb-6e54ae1556c1",
+      "comment": "",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=(//img[@alt='missile'])[2]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "5b3d559d-ccb3-462f-abde-5f10d57adff1",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=(//img[@alt='missile'])[2]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "8ea8e190-fddb-43ab-956e-9d95cba439ea",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "4819c5ca-bd88-4007-9be4-a12bf0bca263",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cell-1-5 > .hover",
+      "targets": [
+        ["css=.cell-1-5 > .hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "8a6d98e5-c403-4d17-a60b-ccfb686143b2",
+      "comment": "",
+      "command": "click",
+      "target": "css=.fa-question > path",
+      "targets": [
+        ["css=.fa-question > path", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "f3bebb09-b6a0-4d4f-a541-a5ed685425aa",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=(//img[@alt='missile'])[3]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "fda0ee4c-8644-4320-936a-3f41d1491eb8",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=(//img[@alt='missile'])[3]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b8d0d9e0-e897-46de-a687-36c9f0aeb78d",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.weapon-button:nth-child(3)",
+      "targets": [
+        ["css=.weapon-button:nth-child(3)", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[3]", "xpath:idRelative"],
+        ["xpath=//button[3]", "xpath:position"],
+        ["xpath=//button[contains(.,'2')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "0202fabd-e352-4cce-a47e-0dd711dcc790",
+      "comment": "",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=(//img[@alt='missile'])[3]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "952dc994-9d6d-4df0-abd4-7c02ee9d2b1d",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[3]", "xpath:idRelative"],
+        ["xpath=//button[3]", "xpath:position"],
+        ["xpath=//button[contains(.,'2')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "b32f2b12-1e72-4477-8adc-4b1dd0ed729a",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "07d53279-0a4c-476f-a877-5d040c482907",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "ccc86c37-34bd-4026-955a-92ac0a29cf77",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.weapon-button:nth-child(2)",
+      "targets": [
+        ["css=.weapon-button:nth-child(2)", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[2]", "xpath:idRelative"],
+        ["xpath=//button[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c662299f-2d69-46ee-b550-1fe3d3810088",
+      "comment": "",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=(//img[@alt='missile'])[3]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "74b6950a-778a-4bcd-9bca-16961ec96e5e",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.weapon-button:nth-child(2)",
+      "targets": [
+        ["css=.weapon-button:nth-child(2)", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[2]", "xpath:idRelative"],
+        ["xpath=//button[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6fb4887c-7ff3-4553-b036-63d00ee457c3",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cell-8-1 > .hover",
+      "targets": [
+        ["css=.cell-8-1 > .hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "e5d6d3b4-c5e6-4341-b379-6bffd5baa042",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=(//img[@alt='missile'])[3]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "afd7a854-7541-4b2f-9133-c9ee721bc8bf",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.weapon-button:nth-child(3) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(3) > img", "css:finder"],
+        ["xpath=(//img[@alt='missile'])[3]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button[3]/img", "xpath:idRelative"],
+        ["xpath=//button[3]/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "6f301ec0-aa7c-48e7-993d-326957d275de",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.weapon-button:nth-child(2)",
+      "targets": [
+        ["css=.weapon-button:nth-child(2)", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button[2]", "xpath:idRelative"],
+        ["xpath=//button[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "96879c25-82f6-4c07-8351-79aa0c11b010",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "7b90337d-309f-45b7-b381-6b7a48e6f752",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "6dd9a42e-be10-4893-aeef-88829ed9a7ef",
+      "comment": "",
+      "command": "click",
+      "target": "css=.target",
+      "targets": [
+        ["css=.target", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "5c21abd1-6632-4986-8ce1-73936cabdcf6",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover",
+      "targets": [
+        ["css=.hover", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "ceb002e3-eba5-46bb-95e7-e1abe1215260",
+      "comment": "",
+      "command": "click",
+      "target": "css=.fa-question",
+      "targets": [
+        ["css=.fa-question", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "eb3df319-8d1d-44cf-9d9e-68e07802285f",
+      "comment": "",
+      "command": "click",
+      "target": "css=.weapon-button:nth-child(1) > img",
+      "targets": [
+        ["css=.weapon-button:nth-child(1) > img", "css:finder"],
+        ["xpath=(//img[@alt='nuclear-bomb'])[2]", "xpath:img"],
+        ["xpath=//div[@id='player_weapons']/button/img", "xpath:idRelative"],
+        ["xpath=//button/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "195427b7-8d32-4103-911a-034e4c3fd42b",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.is-selected",
+      "targets": [
+        ["css=.is-selected", "css:finder"],
+        ["xpath=//div[@id='player_weapons']/button", "xpath:idRelative"],
+        ["xpath=//app-weapons/div/button", "xpath:position"],
+        ["xpath=//button[contains(.,'1')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "079c0746-26df-465b-b509-8b72b7704b4e",
+      "comment": "",
+      "command": "mouseDownAt",
+      "target": "css=.cell-3-3 > .hover > .circle",
+      "targets": [
+        ["css=.cell-3-3 > .hover > .circle", "css:finder"]
+      ],
+      "value": "4,4.5"
+    }, {
+      "id": "96c76d5f-05bd-4aef-a4f2-7f631709c65f",
+      "comment": "",
+      "command": "mouseMoveAt",
+      "target": "css=.cell-3-3 > .hover > .circle",
+      "targets": [
+        ["css=.cell-3-3 > .hover > .circle", "css:finder"]
+      ],
+      "value": "4,4.5"
+    }, {
+      "id": "915bfe29-10d6-446c-929d-0914607aaac7",
+      "comment": "",
+      "command": "mouseUpAt",
+      "target": "css=.cell-3-3 > .hover > .circle",
+      "targets": [
+        ["css=.cell-3-3 > .hover > .circle", "css:finder"]
+      ],
+      "value": "4,4.5"
+    }, {
+      "id": "bcdfedee-97b1-415b-a15f-78c995dcd46c",
+      "comment": "",
+      "command": "click",
+      "target": "css=.cell-3-3 > .hover > .circle",
+      "targets": [
+        ["css=.cell-3-3 > .hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "444496d4-48d1-4315-a719-9cfff885be94",
+      "comment": "",
+      "command": "click",
+      "target": "css=.hover > .circle",
+      "targets": [
+        ["css=.hover > .circle", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "012e754c-2dcc-4bc0-bd59-363a4bc3ea14",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2b5f01d4-07cc-4f39-9af9-e0929ab7adfa",
+      "comment": "Quero utilizar diferentes tipos de mísseis, incluindo mísseis simples, grandes, chuva de mísseis e nucleares, para realizar ataques com diferentes áreas de impacto.",
+      "command": "",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "7f53810a-2723-49a2-9aeb-80c3dffc797a",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": [],
+  "plugins": []
+}
