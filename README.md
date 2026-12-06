@@ -4,7 +4,7 @@
 
 O vídeo de demonstração das test suites desenvolvidas na Parte 2 da ficha encontra-se disponível no seguinte endereço:
 
-[Vídeo de demonstração – YouTube](LINK_DO_VIDEO)
+[Vídeo de demonstração – YouTube](https://youtu.be/til_XjLqCcU)
 
 ## Membros do grupo
 
