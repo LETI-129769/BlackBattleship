@@ -3,8 +3,10 @@ package iscteiul.ista.blackbattleship;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
+import org.openqa.selenium.PageLoadStrategy;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -16,19 +18,21 @@ public class UserStory10Test {
     private WebDriver driver;
     private UserStory10 userStory10;
 
-    /**
-     * Inicializa o WebDriver do Chrome e instancia o Page Object antes de cada teste.
-     */
     @BeforeEach
     public void setUp() {
-        driver = new ChromeDriver();
-        driver.manage().window().maximize();
+        ChromeOptions options = new ChromeOptions();
+        options.setPageLoadStrategy(PageLoadStrategy.EAGER);
+        options.addArguments(
+                "--start-maximized",
+                "--disable-notifications",
+                "--disable-popup-blocking",
+                "--disable-extensions",
+                "--mute-audio"
+        );
+        driver = new ChromeDriver(options);
         userStory10 = new UserStory10(driver);
     }
 
-    /**
-     * Encerra a sessão do navegador após a execução de cada teste.
-     */
     @AfterEach
     public void tearDown() {
         if (driver != null) {
@@ -36,12 +40,6 @@ public class UserStory10Test {
         }
     }
 
-    /**
-     * Verifica se o jogador mantém o turno e consegue efetuar um novo disparo
-     * imediatamente após atingir um navio adversário.
-     *
-     * @throws InterruptedException caso alguma pausa de sincronização seja interrompida.
-     */
     @Test
     public void testVoltarADispararAposAcerto() throws InterruptedException {
         userStory10.iniciarPartida();
